@@ -17,7 +17,7 @@ Both players need the internet and the same game version.
 
 1. **Host:** press **Co-op**, then **Create an invite**, then **Copy invite**. Send the message to your friend.
 2. **Friend:** press **Co-op**, **Paste** the message under *Join a friend*, then **Join with code**.
-3. **Host:** when your friend shows in the party, press **Start the expedition**. Nobody can join a new party after the start.
+3. **Host:** when your friend shows in the party, press **Start the expedition**. Nobody new can join after the start, but a friend who drops out can come back with the same code.
 
 ## Updates
 
